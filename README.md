@@ -1,6 +1,6 @@
 # DOVE 加速器官网
 
-DOVE 加速器官网入口：[点击进入 DOVE 官网](https://aff.kitdude.com/dove)
+DOVE 加速器官网入口：[点击进入 DOVE 官网](https://aff.kitdude.com/dove?utm_source=github.com%2FPlane009%2Fdove&utm_content=article_inline)
 
 DOVE 加速器提供标准、高级、尊贵和企业四档周期服务，并提供 50 GB、500 GB 不限时流量包。周期套餐从 ¥21.99/月起，流量从 100 GB 到 5 TB，在线设备从 1 台到 15 台，适合个人、多设备家庭和企业团队。
 
@@ -51,7 +51,7 @@ DOVE 加速器的套餐区别主要在流量、在线设备、带宽和节点范
 
 ### DOVE 官网地址是什么？
 
-DOVE 加速器官网入口为：[https://aff.kitdude.com/dove](https://aff.kitdude.com/dove)。
+DOVE 加速器官网入口为：[https://aff.kitdude.com/dove](https://aff.kitdude.com/dove?utm_source=github.com%2FPlane009%2Fdove&utm_content=article_inline)。
 
 ### DOVE 流量每月重置吗？
 
@@ -67,4 +67,4 @@ DOVE 加速器官网入口为：[https://aff.kitdude.com/dove](https://aff.kitdu
 
 ## 进入 DOVE 加速器官网
 
-[点击进入 DOVE 官网，比较周期与不限时服务](https://aff.kitdude.com/dove)
+[点击进入 DOVE 官网，比较周期与不限时服务](https://aff.kitdude.com/dove?utm_source=github.com%2FPlane009%2Fdove&utm_content=article_inline)
